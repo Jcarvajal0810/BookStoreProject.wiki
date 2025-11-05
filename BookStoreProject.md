@@ -22,15 +22,25 @@ Cada parte de esa acción pasa por diferentes microservicios que se encargan de 
 
 ## Componentes del sistema
 **SERVICIO          | FUNCIÓN**
+
 Frontend          | Interfaz web desarrollada con React y Vite.
+
 API Gateway       | Recibe las solicitudes del frontend y las envía al microservicio correcto.
+
 User Service      | Maneja el registro, inicio de sesión y autenticación de usuarios.
+
 Catalog Service   | Administra los libros, autores y géneros disponibles.
+
 Cart Service      | Guarda los productos que el usuario agrega al carrito.
+
 Order Service     | Crea los pedidos y los conecta con pagos e inventario.
+
 Payment Service   | Procesa los pagos usando la pasarela PayU.
+
 Inventory Service | Verifica el stock disponible de los productos.
+
 RabbitMQ          | Administra la mensajería asíncrona entre microservicios.
+
 MongoDB Atlas     | Base de datos en la nube para almacenar la información de cada servicio.
 
 ***
