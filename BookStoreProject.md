@@ -8,13 +8,11 @@ El objetivo fue crear un sistema modular, fácil de escalar y más resistente a 
 
 El usuario entra a la página web (frontend) donde puede:
 
-* Buscar libros.
 
 * Agregar productos al carrito.
 
 * Realizar compras.
 
-* Hacer pagos y ver su historial de pedidos.
 
 Cada parte de esa acción pasa por diferentes microservicios que se encargan de una tarea específica.
 
