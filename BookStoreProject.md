@@ -2,7 +2,7 @@
 
 Nuestro proyecto BookStore es una aplicación web desarrollada con una arquitectura de microservicios.
 La idea principal fue dividir las funciones en varios servicios independientes que se comunican entre sí.
-Cada servicio está contenedorizado con Docker y desplegado en AWS, con su propia base de datos en MongoDB Atlas.
+Cada servicio está Dockerizado y desplegado en AWS, con su propia base de datos en MongoDB Atlas.
 
 El objetivo fue crear un sistema modular, fácil de escalar y más resistente a fallos.
 
