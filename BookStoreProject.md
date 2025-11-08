@@ -93,7 +93,7 @@ Cada microservicio tiene su propia base de datos en MongoDB Atlas, lo cual evita
 <img width="5775" height="540" alt="Blank diagram (1)" src="https://github.com/user-attachments/assets/6b5436d0-7f6e-4529-8a16-865d90e0ab79" />
 
 ***
-<img width="1705" height="540" alt="image" src="https://github.com/user-attachments/assets/0f33f0eb-61c9-46f7-8dd5-37082f0f4a08" />
+<img width="1705" height="450" alt="image" src="https://github.com/user-attachments/assets/0f33f0eb-61c9-46f7-8dd5-37082f0f4a08" />
 
 ***
 
